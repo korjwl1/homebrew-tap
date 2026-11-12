@@ -1,6 +1,6 @@
 cask "wireguide" do
-  version "0.6.1"
-  sha256 "54156b9c131b5a074509f6664a9124635b22d0ab219e4de8e94ef43e4c83ddac"
+  version "0.7.0"
+  sha256 "05a0c33145abec97c55b42188f6943debaaf845d751758da590ce767a91e923f"
 
   url "https://github.com/korjwl1/wireguide/releases/download/v#{version}/WireGuide-darwin-arm64.zip"
   name "WireGuide"
@@ -45,5 +45,11 @@ cask "wireguide" do
         "~/Library/Preferences/com.korjwl1.wireguide.plist",
         "/var/run/wireguide",
         "/var/log/wireguide-helper.log",
+        "/var/log/wireguide-helper.log.1",
+        "/var/log/wireguide-helper.log.2",
+        "/var/log/wireguide-helper.log.3",
+        "/var/log/wireguide-helper.log.4",
+        "/var/log/wireguide-helper.log.5",
+        "/var/log/wireguide-helper.stderr.log",
       ]
 end
