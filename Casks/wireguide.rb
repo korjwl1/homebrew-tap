@@ -1,6 +1,6 @@
 cask "wireguide" do
-  version "0.7.0"
-  sha256 "05a0c33145abec97c55b42188f6943debaaf845d751758da590ce767a91e923f"
+  version "0.7.1"
+  sha256 "f31ae512889889c3994faa2d5622b4eade5201530b30f162de35caef38b23c9d"
 
   url "https://github.com/korjwl1/wireguide/releases/download/v#{version}/WireGuide-darwin-arm64.zip"
   name "WireGuide"
